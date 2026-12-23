@@ -1,8 +1,9 @@
 # แผนงานระยะถัดไป — Pool Studio (AR01)
 
-**สถานะ ณ วันที่ 20 ธ.ค. 2026:**
-- **เสร็จแล้ว:** แผนที่ 1 (DWG Export + Smoke Test `PoolHouse` + Project Tree + ทางลัด Desktop), ชุด Parametric เฟอร์นิเจอร์ไทย 25 ชิ้น (รวม GYM และครัวครบชุด), ชุดสัญลักษณ์ก่อสร้างไทย 24 ชิ้น (เอกสารแนบหน้า 5-9 ถึง 5-13), `thaiMaterials.ts` (Cut/Surface หน้า 5-9), และ `thai.titleblock.ar01` + `sheets.ts` (`SP / A / S / EE / SN / M`)
-- **เอกสารแผนอ้างอิง:** [2026-12-19-pool-studio.md](2026-12-19-pool-studio.md), [2026-12-19-pool-studio-bim.md](2026-12-19-pool-studio-bim.md), [module-properties-th.md](module-properties-th.md), [thai-parametric-objects-spec.md](thai-parametric-objects-spec.md)
+**สถานะ ณ วันที่ 23 ธ.ค. 2026:**
+- **เสร็จแล้ว:** แผนที่ 1 (DWG Export + Smoke Test `PoolHouse` + Project Tree + ทางลัด Desktop), ชุด Parametric เฟอร์นิเจอร์ไทย 25 ชิ้น (รวม GYM และครัวครบชุด), ชุดสัญลักษณ์ก่อสร้างไทย 24 ชิ้น (เอกสารแนบหน้า 5-9 ถึง 5-13), `thaiMaterials.ts` (Cut/Surface หน้า 5-9), `thai.titleblock.ar01` + `sheets.ts` (`SP / A / S / EE / SN / M`), ระยะที่ 1.1–1.2, ระยะที่ 2.1–2.2, AI Chat Panel + Presets, ค่าเริ่มต้นหน่วย `m.` / ซ่อน `Structure` / 3D Multi-Floor / Auto-Tag, และต้นแบบ Rebar 3D X-Ray (`2,960` tests passed)
+- **แผนแบ่งงาน 3 Agent (เริ่มที่ Sprint 0):** [2026-12-23-three-agent-plan.md](2026-12-23-three-agent-plan.md)
+- **เอกสารแผนอ้างอิง:** [2026-12-19-pool-studio.md](2026-12-19-pool-studio.md), [2026-12-19-pool-studio-bim.md](2026-12-19-pool-studio-bim.md), [module-properties-th.md](module-properties-th.md), [thai-parametric-objects-spec.md](thai-parametric-objects-spec.md), [2026-12-20-worklog-ar01.md](2026-12-20-worklog-ar01.md)
 
 ---
 
@@ -18,10 +19,11 @@
 - [x] **1.2 เชื่อม Thai Cut/Surface (`thaiMaterials.ts`) เข้ากับ Wall/Material**
   - เพิ่มปุ่มโหลดชุดวัสดุผนังมาตรฐานไทย 6 ชนิด (ผนังก่ออิฐฉาบปูน, อิฐโชว์แนว, ค.ส.ล. ฉาบปูน/เปลือย, ผนังแผ่น 2 ชั้น/ชั้นเดียว) เข้าในรายการ Materials ของเอกสาร
   - ปรับการแสดงลายตัด (Hatch) ตามมาตราส่วนของแผ่น (`1:100`, `1:50`, `1:5`)
-- [ ] **1.3 ปิดงานค้างแผน 1 และจัดระเบียบ Git**
+- [ ] **1.3 ปิดงานค้างแผน 1, จัดระเบียบ Git และ Sprint 0 Stabilization**
   - รัน Playwright `e2e/project-tree.e2e.ts` ให้ผ่านจริง
   - ทดสอบเปิดไฟล์ DWG ที่ส่งออกจาก `PoolHouse` ในโปรแกรม CAD ปลายทางเพื่อตรวจฟอนต์ไทย/ขนาดพิมพ์
-  - แยก `git commit` งานแต่ละหมวดบนสาขา `codex/project-tree`
+  - แยก `git commit` งานแต่ละหมวดบนสาขา `codex/project-tree` และ push ซอร์สโค้ด `opencalque/` ขึ้น GitHub
+  - แก้ React duplicate key (`col`) ใน Rebar UI และตรวจสอบโครงสร้าง `Level 1` ใน `PoolHouse-Phase1.opencalque` + ความเสถียรของ `fillarea.test.ts`
 
 ---
 

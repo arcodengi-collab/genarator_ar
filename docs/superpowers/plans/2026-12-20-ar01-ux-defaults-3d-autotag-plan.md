@@ -1,7 +1,7 @@
 # แผนงานปรับปรุงตั้งค่าพื้นฐาน, Auto-Tag วัสดุ และมุมมอง 3D ทุกชั้น (AR01)
 
-> **สถานะ:** รอผู้ใช้ยืนยันแผน (Planning Only — ยังไม่ได้แก้ไขโค้ด)  
-> **วันที่:** 2026-12-20  
+> **สถานะ:** ดำเนินการโค้ดครบทั้ง 4 หัวข้อแล้ว (ตาม [2026-12-20-worklog-ar01.md](2026-12-20-worklog-ar01.md) ข้อ ซ. — รอตรวจรวม Integration/E2E กับสาย BIM/Rebar ใน Sprint 0 ของ [2026-12-23-three-agent-plan.md](2026-12-23-three-agent-plan.md))  
+> **วันที่:** 2026-12-20 (อัปเดตสถานะ 2026-12-23)  
 > **Repo หลัก:** `C:\Users\jhinb\.genarator_ar\opencalque` (branch `codex/project-tree`)
 
 ---
