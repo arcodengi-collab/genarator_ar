@@ -1,0 +1,33 @@
+Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. col
+[ 1, [], 20 ]
+Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. col
+นท้าย / end
+รัศมีแกนงอ
+ปลายตรง
+คัดลอกชุดคืนระยะลบ
++ DB / RB
+ลากเพื่อหมุน · ล้อเมาส์ซูม · คลิกขวาลากเพื่อเลื่อน
+จัดภาพ 3D
+DB / RB · 20 เส้น
+#1 · DB22 × 4 · แนวแกนรวม ≈ 8.97 m
+#2 · DB22 × 4 · แนวแกนรวม ≈ 8.97 m
+#3 · RB10 × 12 · แนวแกนรวม ≈ 21.86 m
+C-01
+STR · 3 Rebar
+Cancel
+Apply
+OK
+invalid true
+Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. col
+saved {
+  kind: 'DB',
+  diameter: 22,
+  count: 4,
+  position: 'top',
+  spacing: 90,
+  bend: '135',
+  cover: 55,
+  radius: 48,
+  tail: 60
+}
+stage 1

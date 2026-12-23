@@ -1,0 +1,61 @@
+{
+  "format": "pool-bim-1",
+  "id": "PoolHouse",
+  "site": "Site 01",
+  "building": "House",
+  "storeys": [
+    {
+      "id": "1",
+      "name": "ชั้น 1",
+      "z": 0
+    },
+    {
+      "id": "2",
+      "name": "ชั้น 2 (ตรวจระดับ)",
+      "z": 3200
+    }
+  ],
+  "modules": [
+    {
+      "id": "ARC",
+      "discipline": "ARC",
+      "source": "PoolHouse-Phase1.opencalque",
+      "documentId": "poolhouse21",
+      "revision": "1",
+      "base": [
+        0,
+        0,
+        0
+      ],
+      "dependencies": []
+    }
+  ],
+  "placements": [
+    {
+      "id": "P0",
+      "moduleId": "ARC",
+      "revision": "1",
+      "spatialRef": "1",
+      "root": "level_0l9tw3jt2j",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "id": "P1",
+      "moduleId": "ARC",
+      "revision": "1",
+      "spatialRef": "2",
+      "root": "page_2",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0
+    }
+  ]
+}

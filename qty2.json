@@ -1,0 +1,1026 @@
+{
+  "rooms": [
+    {
+      "id": "n109",
+      "name": "Stair",
+      "area": 11.25,
+      "perimeter": 14,
+      "material": "Plain",
+      "materialId": "plain"
+    },
+    {
+      "id": "n110",
+      "name": "Hall",
+      "area": 7.5,
+      "perimeter": 13,
+      "material": "Plain",
+      "materialId": "plain"
+    },
+    {
+      "id": "n111",
+      "name": "Bedroom 2",
+      "area": 14,
+      "perimeter": 15,
+      "material": "Oak",
+      "materialId": "oak"
+    },
+    {
+      "id": "n112",
+      "name": "Bedroom 3",
+      "area": 14,
+      "perimeter": 15,
+      "material": "Oak",
+      "materialId": "oak"
+    },
+    {
+      "id": "n113",
+      "name": "Bathroom",
+      "area": 5.6,
+      "perimeter": 9.6,
+      "material": "Stone",
+      "materialId": "stone"
+    },
+    {
+      "id": "n114",
+      "name": "Master",
+      "area": 20,
+      "perimeter": 18,
+      "material": "Oak",
+      "materialId": "oak"
+    },
+    {
+      "id": "n115",
+      "name": "Closet",
+      "area": 8.75,
+      "perimeter": 12,
+      "material": "Plain",
+      "materialId": "plain"
+    },
+    {
+      "id": "n116",
+      "name": "Ensuite",
+      "area": 6.6,
+      "perimeter": 10.4,
+      "material": "Stone",
+      "materialId": "stone"
+    },
+    {
+      "id": "n117",
+      "name": "Balcony",
+      "area": 7.2,
+      "perimeter": 11.6,
+      "material": "Deck",
+      "materialId": "deck"
+    }
+  ],
+  "walls": [
+    {
+      "id": "n118",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 0.3,
+      "thickness": 100,
+      "height": 3,
+      "footprint": 0.03,
+      "openings": 0,
+      "gross": 0.9,
+      "cut": 0,
+      "net": 0.9,
+      "volume": 0.09
+    },
+    {
+      "id": "n119",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 2.3,
+      "thickness": 100,
+      "height": 3,
+      "footprint": 0.23,
+      "openings": 0,
+      "gross": 6.9,
+      "cut": 0,
+      "net": 6.9,
+      "volume": 0.69
+    },
+    {
+      "id": "n120",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 1.1,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.11,
+      "openings": 0,
+      "gross": 3.08,
+      "cut": 0,
+      "net": 3.08,
+      "volume": 0.308
+    },
+    {
+      "id": "n121",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 2.5,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.25,
+      "openings": 1,
+      "gross": 7,
+      "cut": 1.836,
+      "net": 5.164,
+      "volume": 0.516
+    },
+    {
+      "id": "n122",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 2.6,
+      "thickness": 100,
+      "height": 3,
+      "footprint": 0.26,
+      "openings": 1,
+      "gross": 7.8,
+      "cut": 4.182,
+      "net": 3.618,
+      "volume": 0.362
+    },
+    {
+      "id": "n123",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 0.5,
+      "thickness": 100,
+      "height": 3,
+      "footprint": 0.05,
+      "openings": 0,
+      "gross": 1.5,
+      "cut": 0,
+      "net": 1.5,
+      "volume": 0.15
+    },
+    {
+      "id": "n124",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 4.1,
+      "thickness": 100,
+      "height": 3,
+      "footprint": 0.41,
+      "openings": 0,
+      "gross": 12.3,
+      "cut": 0,
+      "net": 12.3,
+      "volume": 1.23
+    },
+    {
+      "id": "n125",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 0.6,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.06,
+      "openings": 0,
+      "gross": 1.68,
+      "cut": 0,
+      "net": 1.68,
+      "volume": 0.168
+    },
+    {
+      "id": "n126",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 2.5,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.25,
+      "openings": 1,
+      "gross": 7,
+      "cut": 1.673,
+      "net": 5.327,
+      "volume": 0.533
+    },
+    {
+      "id": "n127",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 1.1,
+      "thickness": 100,
+      "height": 3,
+      "footprint": 0.11,
+      "openings": 0,
+      "gross": 3.3,
+      "cut": 0,
+      "net": 3.3,
+      "volume": 0.33
+    },
+    {
+      "id": "n128",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 3.5,
+      "thickness": 100,
+      "height": 3,
+      "footprint": 0.35,
+      "openings": 0,
+      "gross": 10.5,
+      "cut": 0,
+      "net": 10.5,
+      "volume": 1.05
+    },
+    {
+      "id": "n129",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 1.6,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.16,
+      "openings": 1,
+      "gross": 4.48,
+      "cut": 1.836,
+      "net": 2.644,
+      "volume": 0.264
+    },
+    {
+      "id": "n130",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 3.6,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.36,
+      "openings": 1,
+      "gross": 10.08,
+      "cut": 1.836,
+      "net": 8.244,
+      "volume": 0.824
+    },
+    {
+      "id": "n131",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 1.5,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.15,
+      "openings": 1,
+      "gross": 4.2,
+      "cut": 1.673,
+      "net": 2.527,
+      "volume": 0.253
+    },
+    {
+      "id": "n132",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 1.4,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.14,
+      "openings": 0,
+      "gross": 3.92,
+      "cut": 0,
+      "net": 3.92,
+      "volume": 0.392
+    },
+    {
+      "id": "n133",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 2.7,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.27,
+      "openings": 1,
+      "gross": 7.56,
+      "cut": 2.438,
+      "net": 5.123,
+      "volume": 0.512
+    },
+    {
+      "id": "n134",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 1.9,
+      "thickness": 100,
+      "height": 1.1,
+      "footprint": 0.19,
+      "openings": 0,
+      "gross": 2.09,
+      "cut": 0,
+      "net": 2.09,
+      "volume": 0.209
+    },
+    {
+      "id": "n135",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 1.6,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.16,
+      "openings": 0,
+      "gross": 4.48,
+      "cut": 0,
+      "net": 4.48,
+      "volume": 0.448
+    },
+    {
+      "id": "n136",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 4.1,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.41,
+      "openings": 1,
+      "gross": 11.48,
+      "cut": 2.063,
+      "net": 9.417,
+      "volume": 0.942
+    },
+    {
+      "id": "n137",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 3.6,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.36,
+      "openings": 1,
+      "gross": 10.08,
+      "cut": 1.25,
+      "net": 8.83,
+      "volume": 0.883
+    },
+    {
+      "id": "n138",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 4.1,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.41,
+      "openings": 1,
+      "gross": 11.48,
+      "cut": 2.375,
+      "net": 9.105,
+      "volume": 0.91
+    },
+    {
+      "id": "n139",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 3.6,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.36,
+      "openings": 0,
+      "gross": 10.08,
+      "cut": 0,
+      "net": 10.08,
+      "volume": 1.008
+    },
+    {
+      "id": "n140",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 2.1,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.21,
+      "openings": 0,
+      "gross": 5.88,
+      "cut": 0,
+      "net": 5.88,
+      "volume": 0.588
+    },
+    {
+      "id": "n141",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 2,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.2,
+      "openings": 0,
+      "gross": 5.6,
+      "cut": 0,
+      "net": 5.6,
+      "volume": 0.56
+    },
+    {
+      "id": "n142",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 2.9,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.29,
+      "openings": 1,
+      "gross": 8.12,
+      "cut": 1.313,
+      "net": 6.807,
+      "volume": 0.681
+    },
+    {
+      "id": "n143",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 2.1,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.21,
+      "openings": 0,
+      "gross": 5.88,
+      "cut": 0,
+      "net": 5.88,
+      "volume": 0.588
+    },
+    {
+      "id": "n144",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 2.6,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.26,
+      "openings": 1,
+      "gross": 7.28,
+      "cut": 1.877,
+      "net": 5.403,
+      "volume": 0.54
+    },
+    {
+      "id": "n145",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 1.5,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.15,
+      "openings": 1,
+      "gross": 4.2,
+      "cut": 1.375,
+      "net": 2.825,
+      "volume": 0.283
+    },
+    {
+      "id": "n146",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 1,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.1,
+      "openings": 0,
+      "gross": 2.8,
+      "cut": 0,
+      "net": 2.8,
+      "volume": 0.28
+    },
+    {
+      "id": "n147",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 4.1,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.41,
+      "openings": 1,
+      "gross": 11.48,
+      "cut": 4.345,
+      "net": 7.135,
+      "volume": 0.713
+    },
+    {
+      "id": "n148",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 2.6,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.26,
+      "openings": 1,
+      "gross": 7.28,
+      "cut": 1.213,
+      "net": 6.068,
+      "volume": 0.607
+    },
+    {
+      "id": "n149",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 3.6,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.36,
+      "openings": 0,
+      "gross": 10.08,
+      "cut": 0,
+      "net": 10.08,
+      "volume": 1.008
+    },
+    {
+      "id": "n150",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 2.3,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.23,
+      "openings": 1,
+      "gross": 6.44,
+      "cut": 1.338,
+      "net": 5.102,
+      "volume": 0.51
+    },
+    {
+      "id": "n151",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 3.1,
+      "thickness": 100,
+      "height": 2.8,
+      "footprint": 0.31,
+      "openings": 0,
+      "gross": 8.68,
+      "cut": 0,
+      "net": 8.68,
+      "volume": 0.868
+    },
+    {
+      "id": "n152",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 1.9,
+      "thickness": 100,
+      "height": 1.1,
+      "footprint": 0.19,
+      "openings": 0,
+      "gross": 2.09,
+      "cut": 0,
+      "net": 2.09,
+      "volume": 0.209
+    },
+    {
+      "id": "n153",
+      "name": "",
+      "material": "",
+      "materialId": "",
+      "length": 4.1,
+      "thickness": 100,
+      "height": 1.1,
+      "footprint": 0.41,
+      "openings": 0,
+      "gross": 4.51,
+      "cut": 0,
+      "net": 4.51,
+      "volume": 0.451
+    }
+  ],
+  "openings": [
+    {
+      "kind": "arch.door",
+      "label": "Door",
+      "width": 0.82,
+      "height": 2.04,
+      "count": 2
+    },
+    {
+      "kind": "arch.door",
+      "label": "Door",
+      "width": 0.9,
+      "height": 2.04,
+      "count": 3
+    },
+    {
+      "kind": "arch.door",
+      "label": "Door",
+      "width": 0.92,
+      "height": 2.04,
+      "count": 1
+    },
+    {
+      "kind": "arch.door",
+      "label": "Door",
+      "width": 2.05,
+      "height": 2.04,
+      "count": 1
+    },
+    {
+      "kind": "arch.door",
+      "label": "Door",
+      "width": 2.13,
+      "height": 2.04,
+      "count": 1
+    },
+    {
+      "kind": "arch.window",
+      "label": "Window",
+      "width": 0.97,
+      "height": 1.25,
+      "count": 1
+    },
+    {
+      "kind": "arch.window",
+      "label": "Window",
+      "width": 1,
+      "height": 1.25,
+      "count": 1
+    },
+    {
+      "kind": "arch.window",
+      "label": "Window",
+      "width": 1.05,
+      "height": 1.25,
+      "count": 1
+    },
+    {
+      "kind": "arch.window",
+      "label": "Window",
+      "width": 1.07,
+      "height": 1.25,
+      "count": 1
+    },
+    {
+      "kind": "arch.window",
+      "label": "Window",
+      "width": 1.1,
+      "height": 1.25,
+      "count": 1
+    },
+    {
+      "kind": "arch.window",
+      "label": "Window",
+      "width": 1.65,
+      "height": 1.25,
+      "count": 1
+    },
+    {
+      "kind": "arch.window",
+      "label": "Window",
+      "width": 1.9,
+      "height": 1.25,
+      "count": 1
+    },
+    {
+      "kind": "arch.window",
+      "label": "Window",
+      "width": 1.95,
+      "height": 1.25,
+      "count": 1
+    }
+  ],
+  "floors": [
+    {
+      "id": "deck",
+      "material": "Deck",
+      "rooms": 1,
+      "area": 7.2
+    },
+    {
+      "id": "oak",
+      "material": "Oak",
+      "rooms": 3,
+      "area": 48
+    },
+    {
+      "id": "plain",
+      "material": "Plain",
+      "rooms": 3,
+      "area": 27.5
+    },
+    {
+      "id": "stone",
+      "material": "Stone",
+      "rooms": 2,
+      "area": 12.2
+    }
+  ],
+  "materials": [
+    {
+      "material": "",
+      "thickness": 100,
+      "length": 86.7,
+      "area": 199.59,
+      "volume": 19.959
+    }
+  ],
+  "objects": [
+    {
+      "kind": "parametric",
+      "id": "arch.armchair {\"depth\":850,\"seats\":1,\"width\":850}",
+      "name": "Armchair",
+      "count": 2,
+      "of": "arch.armchair",
+      "props": {
+        "width": 850,
+        "depth": 850,
+        "seats": 1
+      },
+      "detail": []
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.bathtub {\"length\":1700,\"rim\":60,\"width\":750}",
+      "name": "Bathtub",
+      "count": 1,
+      "of": "arch.bathtub",
+      "props": {
+        "length": 1700,
+        "width": 750,
+        "rim": 60
+      },
+      "detail": []
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.bedside {\"depth\":420,\"drawers\":1,\"height\":550,\"width\":450}",
+      "name": "Bedside table",
+      "count": 6,
+      "of": "arch.bedside",
+      "props": {
+        "width": 450,
+        "depth": 420,
+        "height": 550,
+        "drawers": 1
+      },
+      "detail": []
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.desk {\"depth\":475,\"width\":1250}",
+      "name": "Desk",
+      "count": 1,
+      "of": "arch.desk",
+      "props": {
+        "width": 1250,
+        "depth": 475
+      },
+      "detail": [
+        {
+          "label": "Depth",
+          "value": 475
+        }
+      ]
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.desk {\"depth\":570,\"width\":1250}",
+      "name": "Desk",
+      "count": 1,
+      "of": "arch.desk",
+      "props": {
+        "width": 1250,
+        "depth": 570
+      },
+      "detail": [
+        {
+          "label": "Depth",
+          "value": 570
+        }
+      ]
+    },
+    {
+      "kind": "parametric",
+      "id": "furn.bed {\"length\":2000,\"width\":1400}",
+      "name": "Double bed",
+      "count": 1,
+      "of": "furn.bed",
+      "props": {
+        "width": 1400,
+        "length": 2000
+      },
+      "detail": [
+        {
+          "label": "Width",
+          "value": 1400
+        }
+      ]
+    },
+    {
+      "kind": "parametric",
+      "id": "furn.bed {\"length\":2000,\"width\":1800}",
+      "name": "Double bed",
+      "count": 2,
+      "of": "furn.bed",
+      "props": {
+        "width": 1800,
+        "length": 2000
+      },
+      "detail": [
+        {
+          "label": "Width",
+          "value": 1800
+        }
+      ]
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.washbasin.double {\"below\":\"None\",\"bowls\":2,\"depth\":500,\"feet\":false,\"width\":1300}",
+      "name": "Double washbasin",
+      "count": 1,
+      "of": "arch.washbasin.double",
+      "props": {
+        "width": 1300,
+        "depth": 500,
+        "bowls": 2,
+        "below": "None",
+        "feet": false
+      },
+      "detail": []
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.officechair {}",
+      "name": "Office chair",
+      "count": 2,
+      "of": "arch.officechair",
+      "props": {},
+      "detail": []
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.showertray {\"depth\":1000,\"width\":950}",
+      "name": "Shower tray",
+      "count": 1,
+      "of": "arch.showertray",
+      "props": {
+        "width": 950,
+        "depth": 1000
+      },
+      "detail": []
+    },
+    {
+      "kind": "parametric",
+      "id": "out.shrub {\"diameter\":720,\"height\":1000}",
+      "name": "Shrub",
+      "count": 1,
+      "of": "out.shrub",
+      "props": {
+        "diameter": 720,
+        "height": 1000
+      },
+      "detail": []
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.sideboard {\"depth\":400,\"doors\":3,\"fronts\":\"Doors\",\"height\":640,\"width\":1800}",
+      "name": "Sideboard",
+      "count": 1,
+      "of": "arch.sideboard",
+      "props": {
+        "width": 1800,
+        "depth": 400,
+        "height": 640,
+        "doors": 3,
+        "fronts": "Doors"
+      },
+      "detail": []
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.toilet {\"depth\":700,\"width\":380}",
+      "name": "Toilet",
+      "count": 2,
+      "of": "arch.toilet",
+      "props": {
+        "width": 380,
+        "depth": 700
+      },
+      "detail": []
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.wardrobe {\"depth\":600,\"doors\":2,\"height\":2200,\"opening\":\"Hinged\",\"width\":1180}",
+      "name": "Wardrobe",
+      "count": 1,
+      "of": "arch.wardrobe",
+      "props": {
+        "width": 1180,
+        "depth": 600,
+        "height": 2200,
+        "doors": 2,
+        "opening": "Hinged"
+      },
+      "detail": [
+        {
+          "label": "Width",
+          "value": 1180
+        }
+      ]
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.wardrobe {\"depth\":600,\"doors\":2,\"height\":2200,\"opening\":\"Hinged\",\"width\":1460}",
+      "name": "Wardrobe",
+      "count": 1,
+      "of": "arch.wardrobe",
+      "props": {
+        "width": 1460,
+        "depth": 600,
+        "height": 2200,
+        "doors": 2,
+        "opening": "Hinged"
+      },
+      "detail": [
+        {
+          "label": "Width",
+          "value": 1460
+        }
+      ]
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.wardrobe {\"depth\":600,\"doors\":2,\"height\":2200,\"opening\":\"Hinged\",\"width\":1550}",
+      "name": "Wardrobe",
+      "count": 1,
+      "of": "arch.wardrobe",
+      "props": {
+        "width": 1550,
+        "depth": 600,
+        "height": 2200,
+        "doors": 2,
+        "opening": "Hinged"
+      },
+      "detail": [
+        {
+          "label": "Width",
+          "value": 1550
+        }
+      ]
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.wardrobe {\"depth\":600,\"doors\":2,\"height\":2200,\"opening\":\"Hinged\",\"width\":3400}",
+      "name": "Wardrobe",
+      "count": 1,
+      "of": "arch.wardrobe",
+      "props": {
+        "width": 3400,
+        "depth": 600,
+        "height": 2200,
+        "doors": 2,
+        "opening": "Hinged"
+      },
+      "detail": [
+        {
+          "label": "Width",
+          "value": 3400
+        }
+      ]
+    },
+    {
+      "kind": "parametric",
+      "id": "arch.washbasin {\"below\":\"None\",\"bowls\":1,\"depth\":450,\"feet\":false,\"width\":850}",
+      "name": "Washbasin",
+      "count": 1,
+      "of": "arch.washbasin",
+      "props": {
+        "width": 850,
+        "depth": 450,
+        "bowls": 1,
+        "below": "None",
+        "feet": false
+      },
+      "detail": []
+    }
+  ]
+}

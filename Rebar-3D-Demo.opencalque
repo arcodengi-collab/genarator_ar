@@ -1,0 +1,79 @@
+{
+  "format": "opencalque",
+  "version": 2,
+  "id": "doc_4tad1wfcg5",
+  "name": "DB & RB · 3D Example",
+  "unit": "mm",
+  "layers": {
+    "layer_1": {
+      "id": "layer_1",
+      "name": "Layer 1",
+      "order": "a0"
+    }
+  },
+  "nodes": {
+    "page_1": {
+      "id": "page_1",
+      "type": "page",
+      "name": "Page 1",
+      "parent": null,
+      "order": "a0"
+    },
+    "col": {
+      "bim": {
+        "discipline": "STR",
+        "module": "Column",
+        "mark": "C-01",
+        "specification": "3D demonstration only",
+        "bars": [
+          {
+            "kind": "DB",
+            "diameter": 22,
+            "count": 4,
+            "position": "top",
+            "spacing": 100,
+            "bend": "90",
+            "cover": 55,
+            "radius": 48,
+            "tail": 60
+          },
+          {
+            "kind": "DB",
+            "diameter": 22,
+            "count": 4,
+            "position": "bottom",
+            "spacing": 100,
+            "bend": "90",
+            "cover": 55,
+            "radius": 48,
+            "tail": 60
+          },
+          {
+            "kind": "RB",
+            "diameter": 10,
+            "count": 12,
+            "position": "stirrup",
+            "spacing": 160,
+            "bend": "135",
+            "cover": 25,
+            "radius": 24,
+            "tail": 45
+          }
+        ]
+      },
+      "id": "col",
+      "parent": "page_1",
+      "order": "a0",
+      "layer": "layer_1",
+      "type": "parametric",
+      "kind": "arch.column",
+      "props": {
+        "width": 500,
+        "depth": 450,
+        "height": 2200
+      },
+      "x": 0,
+      "y": 0
+    }
+  }
+}

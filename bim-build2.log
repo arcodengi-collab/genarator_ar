@@ -1,0 +1,64 @@
+vite v7.3.7 building ssr environment for production...
+transforming...
+../../node_modules/.pnpm/zod@4.6.5/node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "../../node_modules/.pnpm/zod@4.6.5/node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+../../node_modules/.pnpm/zod@4.6.5/node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "../../node_modules/.pnpm/zod@4.6.5/node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 688 modules transformed.
+rendering chunks...
+out/main/index.js           598.89 kB
+out/main/mcp-B67h5tRL.js  1,682.45 kB
+✓ built in 4.95s
+vite v7.3.7 building ssr environment for production...
+transforming...
+✓ 1 modules transformed.
+rendering chunks...
+out/preload/index.js  3.25 kB
+✓ built in 16ms
+vite v7.3.7 building client environment for production...
+transforming...
+../../node_modules/.pnpm/zod@4.6.5/node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "../../node_modules/.pnpm/zod@4.6.5/node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+../../node_modules/.pnpm/zod@4.6.5/node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "../../node_modules/.pnpm/zod@4.6.5/node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 2590 modules transformed.
+rendering chunks...
+../desktop/out/renderer/index.html                                      5.94 kB
+../desktop/out/renderer/assets/index-CXE1Onb6.css                     343.56 kB
+../desktop/out/renderer/assets/kitchen-CHJx4BMh.js                      0.45 kB
+../desktop/out/renderer/assets/bathroom-CnkObSs5.js                     0.45 kB
+../desktop/out/renderer/assets/node.browser-BbVN30vJ.js                 0.48 kB
+../desktop/out/renderer/assets/furniture-CcIFDrE5.js                    1.16 kB
+../desktop/out/renderer/assets/node.browser-Dsk0Ox5h.js                 2.73 kB
+../desktop/out/renderer/assets/apartment-CN9zX1dL.js                   16.49 kB
+../desktop/out/renderer/assets/house-nX87s0dR.js                       21.22 kB
+../desktop/out/renderer/assets/office-B_D7appR.js                      23.52 kB
+../desktop/out/renderer/assets/debug-Dq2gXEK8.js                       37.73 kB
+../desktop/out/renderer/assets/NotoSansHebrew-Regular-FjSrd-oP.js      40.73 kB
+../desktop/out/renderer/assets/THIRD-PARTY-NOTICES-hkCYrPU9.js         97.74 kB
+../desktop/out/renderer/assets/NotoSansArabic-Regular-8O1ENVg8.js     180.12 kB
+../desktop/out/renderer/assets/NotoSans-Regular-B6lMRY6s.js           373.25 kB
+../desktop/out/renderer/assets/pdf-CJH1LMZ9.js                        854.54 kB
+../desktop/out/renderer/assets/render-D8JU-6ef.js                   1,157.54 kB
+../desktop/out/renderer/assets/pdf.worker-B7AEPCOG.js               2,197.25 kB
+../desktop/out/renderer/assets/index-eREKsmJ1.js                    7,267.75 kB
+../desktop/out/renderer/assets/NotoSansJP-Regular-C8Jjen_n.js       7,318.36 kB
+../desktop/out/renderer/assets/NotoSansKR-Regular-PrshTT5x.js       7,549.69 kB
+../desktop/out/renderer/assets/NotoSansSC-Regular-Cj7h6PmO.js      13,699.65 kB
+✓ built in 18.79s

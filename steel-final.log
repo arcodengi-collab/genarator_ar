@@ -1,0 +1,32 @@
+[ 1, [], 20 ]
+ปลายตรง
+คัดลอกชุดคืนระยะลบ
++ DB / RB
+ลากเพื่อหมุน · ล้อเมาส์ซูม · คลิกขวาลากเพื่อเลื่อน
+จัดภาพ 3D แปลน ด้านหน้า ด้านข้าง
+DB / RB · 20 เส้น
+#1 · DB22 × 4 · แนวแกนรวม ≈ 8.97 m
+#2 · DB22 × 4 · แนวแกนรวม ≈ 8.97 m
+#3 · RB10 × 12 · แนวแกนรวม ≈ 21.86 m
+C-01
+STR · 3 Rebar
+Cancel
+Apply
+OK
+buttons visible true
+preview moves true
+invalid true
+saved {
+  kind: 'DB',
+  diameter: 22,
+  count: 4,
+  position: 'top',
+  spacing: 90,
+  bend: '135',
+  cover: 55,
+  radius: 48,
+  tail: 60
+}
+stage 1
+stage toggle true
+undo/reload [ 100, 90 ]

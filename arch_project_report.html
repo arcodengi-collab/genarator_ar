@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>Arch Room Planner v3.0 - รายงานสรุปโครงการ</title>
+<style>
+  body { font-family: 'Segoe UI', Tahoma, sans-serif; margin: 28px; color: #222; background: #f8f9fa; }
+  h1 { color: #1b4f72; margin-bottom: 4px; }
+  .meta { color: #555; margin-bottom: 20px; }
+  .cards { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 24px; }
+  .card { background: #fff; border: 1px solid #dce1e7; border-radius: 8px; padding: 14px 18px; min-width: 170px; }
+  .card .k { font-size: 12px; color: #666; }
+  .card .v { font-size: 20px; font-weight: 700; color: #1b4f72; margin-top: 4px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; }
+  th, td { border: 1px solid #e0e4e8; padding: 8px 10px; text-align: left; font-size: 13px; }
+  th { background: #1b4f72; color: #fff; }
+  tr:nth-child(even) { background: #f4f7f9; }
+</style>
+</head>
+<body>
+  <h1>Arch Room Planner v3.0 — รายงานสรุปพื้นที่และกฎหมาย</h1>
+  <div class="meta">ขนาดบ้าน: <b>Scale M</b> | พื้นที่ใช้งานภายในสุทธิ: <b>168.0 ตร.ม.</b> | คะแนน V2 D6: <b>ยังไม่ได้ตรวจ</b></div>
+  <div class="cards">
+    <div class="card"><div class="k">พื้นที่โฉนดที่ดิน</div><div class="v">516.6 ตร.ม.</div></div>
+    <div class="card"><div class="k">พื้นที่อาคารรวม (GFA)</div><div class="v">255.7 ตร.ม.</div></div>
+    <div class="card"><div class="k">พื้นที่ว่าง (OSR ≥ 30%)</div><div class="v">75.6% (ผ่าน)</div></div>
+    <div class="card"><div class="k">FAR</div><div class="v">0.43</div></div>
+    <div class="card"><div class="k">ประมาณราคา (18,000 บ./ตร.ม.)</div><div class="v">4,602,600 บาท</div></div>
+    <div class="card"><div class="k">เกณฑ์ D1-D2 / ทางเดิน</div><div class="v" style="font-size:14px;">PASS | ตรวจพบ 10 จุด (แชร์ท่อ 0)</div></div>
+    <div class="card"><div class="k">Hardscape (เดินรถ 25㎡)</div><div class="v" style="font-size:16px;">77 ตร.ม. (15%)</div></div>
+    <div class="card"><div class="k">Softscape (พื้นที่สีเขียว)</div><div class="v" style="font-size:16px;color:#1e8449;">268 ตร.ม. (52%)</div></div>
+  </div>
+  <h2>ตารางรายการห้องทั้งหมด (21 ห้อง)</h2>
+  <table>
+    <thead><tr><th>ชั้น</th><th>ชื่อห้อง</th><th>ประเภท</th><th>โซน</th><th>กว้าง × ยาว (ม.)</th><th>สูง (ม.)</th><th>พื้นที่ (ตร.ม.)</th></tr></thead>
+    <tbody>
+      <tr><td>F1</td><td><b>F1_STAIR</b></td><td>STAIR</td><td>CIRCULATION</td><td>2.50 × 4.50</td><td>3.00</td><td>11.25</td></tr><tr><td>F1</td><td><b>F1_POOL</b></td><td>POOL</td><td>OUTDOOR</td><td>4.00 × 8.00</td><td>1.50</td><td>32.00</td></tr><tr><td>F1</td><td><b>F1_PUMP</b></td><td>PUMP</td><td>OUTDOOR</td><td>1.50 × 2.00</td><td>2.00</td><td>3.00</td></tr><tr><td>F1</td><td><b>F1_TERRACE</b></td><td>TERRACE</td><td>OUTDOOR</td><td>2.50 × 5.00</td><td>2.80</td><td>12.50</td></tr><tr><td>F1</td><td><b>F1_DINING</b></td><td>DINING</td><td>PUBLIC</td><td>3.50 × 4.00</td><td>3.00</td><td>14.00</td></tr><tr><td>F1</td><td><b>F1_FOYER</b></td><td>FOYER</td><td>PUBLIC</td><td>2.50 × 3.00</td><td>3.00</td><td>7.50</td></tr><tr><td>F1</td><td><b>F1_LIVING</b></td><td>LIVING</td><td>PUBLIC</td><td>4.00 × 5.00</td><td>3.00</td><td>20.00</td></tr><tr><td>F1</td><td><b>F1_GARAGE</b></td><td>GARAGE</td><td>SERVICE</td><td>5.50 × 6.00</td><td>2.80</td><td>33.00</td></tr><tr><td>F1</td><td><b>F1_KITCHEN</b></td><td>KITCHEN</td><td>SERVICE</td><td>3.00 × 3.50</td><td>2.80</td><td>10.50</td></tr><tr><td>F1</td><td><b>F1_PANTRY</b></td><td>PANTRY</td><td>SERVICE</td><td>2.50 × 3.50</td><td>2.80</td><td>8.75</td></tr><tr><td>F1</td><td><b>F1_POWDER</b></td><td>POWDER</td><td>SERVICE</td><td>1.50 × 2.20</td><td>2.80</td><td>3.30</td></tr><tr><td>F1</td><td><b>F1_STORAGE</b></td><td>STORAGE</td><td>SERVICE</td><td>2.00 × 2.50</td><td>2.80</td><td>5.00</td></tr><tr><td>F2</td><td><b>F2_HALLWAY</b></td><td>HALLWAY</td><td>CIRCULATION</td><td>1.50 × 5.00</td><td>2.80</td><td>7.50</td></tr><tr><td>F2</td><td><b>F2_STAIR</b></td><td>STAIR</td><td>CIRCULATION</td><td>2.50 × 4.50</td><td>3.00</td><td>11.25</td></tr><tr><td>F2</td><td><b>F2_BALCONY</b></td><td>BALCONY</td><td>OUTDOOR</td><td>1.80 × 4.00</td><td>2.80</td><td>7.20</td></tr><tr><td>F2</td><td><b>F2_BATHROOM</b></td><td>BATHROOM</td><td>PRIVATE</td><td>2.00 × 2.80</td><td>2.80</td><td>5.60</td></tr><tr><td>F2</td><td><b>F2_BEDROOM</b></td><td>BEDROOM</td><td>PRIVATE</td><td>3.50 × 4.00</td><td>2.80</td><td>14.00</td></tr><tr><td>F2</td><td><b>F2_BEDROOM.001</b></td><td>BEDROOM</td><td>PRIVATE</td><td>3.50 × 4.00</td><td>2.80</td><td>14.00</td></tr><tr><td>F2</td><td><b>F2_CLOSET</b></td><td>CLOSET</td><td>PRIVATE</td><td>2.50 × 3.50</td><td>2.80</td><td>8.75</td></tr><tr><td>F2</td><td><b>F2_MASTER</b></td><td>MASTER</td><td>PRIVATE</td><td>4.00 × 5.00</td><td>2.80</td><td>20.00</td></tr><tr><td>F2</td><td><b>F2_MASTER_BATH</b></td><td>MASTER_BATH</td><td>PRIVATE</td><td>2.20 × 3.00</td><td>2.80</td><td>6.60</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

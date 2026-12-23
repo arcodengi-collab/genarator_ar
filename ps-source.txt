@@ -1,0 +1,210 @@
+<div id="poolstudio" lang="th">
+<style>
+#poolstudio{color-scheme:light dark;--bg:light-dark(#fff,#20262e);--ink:light-dark(#1b2939,#f1f4f8);--mut:light-dark(#596b7c,#bbc8d3);--line:light-dark(#dde3e9,#384550);--soft:light-dark(#f4f7fa,#2b3541);--accent:#106bba;--tint:light-dark(#e5f2ff,#223f59);--blue:light-dark(#075da9,#90cdff);font:13px/1.5 "Leelawadee UI",Tahoma,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:13px;overflow:hidden;container-type:inline-size;text-align:left}
+#poolstudio *{box-sizing:border-box}
+#poolstudio button,#poolstudio input{font:inherit;color:inherit}
+#poolstudio button{border:0;background:transparent;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 9px;min-height:33px;line-height:1.35}
+#poolstudio button:hover{background:var(--soft);color:var(--blue)}
+#poolstudio button[aria-pressed=true]{background:var(--tint);color:var(--blue);font-weight:600;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--blue) 20%,transparent)}
+#poolstudio button:disabled{opacity:.4}
+#poolstudio .row{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+#poolstudio .top{padding:10px 12px;background:#142135;color:#f6faff;gap:9px}
+#poolstudio .top button:hover{background:#30425b;color:white}
+#poolstudio .brand{font:650 17px 'Segoe UI',sans-serif;letter-spacing:-.6px;display:flex;gap:8px;align-items:center}
+#poolstudio .file{color:#dae4f1;border-left:1px solid #536078;padding-left:14px;margin-left:4px}
+#poolstudio .gap{flex:1}
+#poolstudio .primary{background:var(--accent);color:white}
+#poolstudio .top .primary{background:#2379d3}
+#poolstudio .modes{border-bottom:1px solid var(--line);padding:6px 9px}
+#poolstudio .modes button{padding:8px 12px}
+#poolstudio .shell{display:grid;grid-template-columns:158px minmax(0,1fr) 203px;min-height:510px}
+#poolstudio .left{border-right:1px solid var(--line)}
+#poolstudio .right{border-left:1px solid var(--line)}
+#poolstudio .group{padding:12px 10px;border-bottom:1px solid var(--line)}
+#poolstudio .label{font-size:12px;color:var(--mut);font-weight:600;display:flex;align-items:center;justify-content:space-between;margin:0 3px 9px}
+#poolstudio .stack button{width:100%;justify-content:flex-start;text-align:left;gap:9px;margin:1px 0}
+#poolstudio .tools{display:grid;grid-template-columns:repeat(2,1fr);gap:4px}
+#poolstudio .tools button{flex-direction:column;gap:4px;border:1px solid var(--line);min-height:52px;font-size:12px}
+#poolstudio .ico{width:17px;height:17px;flex:none}
+#poolstudio .stage{position:relative;display:flex;flex-direction:column;min-width:0;background:light-dark(#eef2f6,#171f29);overflow:hidden}
+#poolstudio .dots{background-image:radial-gradient(light-dark(#ccd5de,#39434e) .85px,transparent .85px);background-size:16px 16px}
+#poolstudio .bar{padding:9px;gap:3px;z-index:1}
+#poolstudio .bar button,#poolstudio .float{background:var(--bg);box-shadow:0 1px 4px #132a4415;border:1px solid var(--line)}
+#poolstudio .board{position:relative;flex:1;min-height:350px;overflow:hidden;touch-action:none}
+#poolstudio .sheet{position:absolute;inset:0;display:grid;place-items:center;transform-origin:center}
+#poolstudio .sheet>svg{position:absolute;width:97%;height:98%;background:transparent;overflow:visible}
+#poolstudio .sheet>svg>rect:first-child{display:none}
+#poolstudio .sheet svg text{pointer-events:none}
+#poolstudio .sheet [stroke="#ffffff"]{fill:#293c50;stroke:#293c50}
+#poolstudio .sheet [stroke="#4b5659"]{stroke:#455d6a}
+#poolstudio .sheet [fill="#d1e7eb"]{fill:#afe1ee}
+#poolstudio .sheet [fill="#faf4e9"]{fill:#f7ead5}
+#poolstudio .sheet [fill="#325863"]{fill:var(--mut)}
+#poolstudio .sheet [stroke="#325863"]{stroke:var(--mut)}
+#poolstudio .sheet .chosen{fill:#bcdfff!important;stroke:#1472ce;stroke-width:60}
+#poolstudio .noFurniture [stroke="#4b5659"],#poolstudio .noFurniture [fill="#4b5659"],#poolstudio .noLabels text,#poolstudio .noDims [stroke="#325863"],#poolstudio .noDims [fill="#325863"]{display:none}
+#poolstudio .float{margin:10px auto;border-radius:9px;padding:3px;z-index:1}
+#poolstudio .pair{display:flex;align-items:center;justify-content:space-between;gap:5px;padding:5px 3px;color:var(--mut);font-size:12px}
+#poolstudio .pair b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+#poolstudio .result{margin:0 3px 6px;font-weight:600;font-size:16px}
+#poolstudio .info{font-size:12px;color:var(--mut);margin:4px 3px 9px}
+#poolstudio .tip{background:var(--soft);padding:10px;border-radius:7px;min-height:64px;font-size:12px;overflow-wrap:anywhere}
+#poolstudio .foot{padding:6px 9px;border-top:1px solid var(--line);font-size:11px;color:var(--mut)}
+#poolstudio .foot input{background:var(--soft);border:1px solid var(--line);border-radius:5px;min-width:100px;flex:1;padding:7px}
+#poolstudio .manual{padding:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px;background:var(--soft)}
+#poolstudio .manual section{padding:12px;background:var(--bg);border-radius:8px;font-size:12px}
+#poolstudio .manual p{margin:7px 0;color:var(--mut)}
+#poolstudio .manual b{color:var(--ink)}
+#poolstudio [hidden]{display:none!important}
+@container(max-width:800px){#poolstudio .shell{grid-template-columns:142px minmax(0,1fr)}#poolstudio .right{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}#poolstudio .modes button{padding:7px}#poolstudio .file{display:none}}
+@container(max-width:560px){#poolstudio .shell{display:flex;flex-direction:column}#poolstudio .left{display:flex;flex-wrap:wrap}#poolstudio .group{padding:7px;flex:1}#poolstudio .left .group:nth-child(2){flex-basis:100%;order:3}#poolstudio .tools{display:flex;flex-wrap:wrap}#poolstudio .tools button{flex:1;min-width:60px}#poolstudio .right{grid-template-columns:1fr 1fr}#poolstudio .right .group:last-child{grid-column:1/-1}#poolstudio .board{min-height:290px}#poolstudio .top{gap:3px}#poolstudio .brand{font-size:15px}#poolstudio .bar{padding:4px}}
+@media(pointer:coarse){#poolstudio button{min-height:44px}}
+</style>
+<div class="top row"><div class="brand"><svg width="28" height="28" viewBox="0 0 28 28"><path fill="#73d8ed" d="M2 7 14 1 26 7 14 13Z M2 10 12.5 15.4V27L2 21.5Z"/><path fill="#559aff" d="M15.5 15.4 26 10V17L15.5 22Z"/></svg>Pool Studio</div><span class="file">PoolHouse &nbsp; / &nbsp; บ้านพัก 2 ชั้น</span><span class="gap"></span><div class="row" id="psfile"></div></div>
+<div class="modes row" id="psmodes"></div>
+<div class="shell">
+<div class="left">
+<div class="group stack"><div class="label">ชั้นอาคาร <span>02</span></div><div id="psfloors"></div></div>
+<div class="group"><div id="pstitle" class="label"></div><div class="tools" id="pstools"></div></div>
+<div class="group stack"><div class="label">การแสดงผล</div><div id="pslayers"></div></div>
+</div>
+<div class="stage dots" id="psstage">
+<div class="bar row" id="psbar"></div>
+<div class="board" id="psboard"><div class="sheet" id="pssheet"></div></div>
+<div class="row float" id="pszoom"></div>
+</div>
+<div class="right">
+<div class="group"><div class="label">คุณสมบัติ <span id="pscode"></span></div><div id="psprops"></div></div>
+<div class="group stack"><div class="label">เครื่องมือด่วน</div><div id="psquick"></div></div>
+<div class="group"><div class="label" id="pshint">วิธีใช้งาน</div><div class="tip" aria-live="polite" id="psmsg">เลือกห้องในแปลนเพื่อดูขนาด หรือเลือกเครื่องมือทางซ้ายเพื่อทดลองวาด</div></div>
+</div></div>
+<form class="row foot" id="pscmd"><span>〉</span><input aria-label="คำสั่ง CAD" placeholder="พิมพ์คำสั่ง เช่น LINE, WALL, DIM, UNDO"><button>รัน</button><div id="pssnap" class="row"></div><span>mm</span></form>
+<div id="psguide" class="manual" hidden></div>
+<template id="psone">FLOOR_ONE</template>
+<template id="pstwo">FLOOR_TWO</template>
+<script>
+(()=>{
+const root=document.getElementById('poolstudio'), q=id=>root.querySelector('#ps'+id), sheet=q('sheet'), board=q('board')
+const icons={
+file:'M5 3h9l5 5v13H5Z M14 3v6h5',save:'M4 3h13l4 4v14H3V3Z M7 3v6h9V3 M7 21v-8h10v8',out:'M12 16V2m-5 5 5-5 5 5 M3 14v7h18v-7',home:'M2 11 12 3l10 8 M5 10v11h14V10 M10 21v-7h4v7',cad:'M3 21 9 3l7 18 M6 14h8 M17 4l4 4m-4 0 4-4',sofa:'M5 11V6q0-2 2-2h10q2 0 2 2v5 M6 15h12v-3a2 2 0 0 1 4 0v7H2v-7a2 2 0 0 1 4 0Z M5 19v2m14-2v2',cube:'M12 2 22 7v10l-10 5-10-5V7Z M2 7l10 5 10-5 M12 12v10',ai:'M10 3Q10 12 2 12Q10 12 10 21Q10 12 18 12Q10 12 10 3Z M19 2v6m-3-3h6',layers:'M2 7 12 2l10 5-10 5Z M2 12l10 5 10-5 M2 17l10 5 10-5',wall:'M2 5h20v14H2Z M2 12h20 M12 5v7 M7 12v7m10-7v7',door:'M3 21V3h18v18 M3 21A18 18 0 0 0 21 3',window:'M3 4h18v16H3Z M12 4v16 M3 12h18',stairs:'M2 21h5v-6h5V9h5V3h5',room:'M3 3h18v18H3Z M3 12h9V3 M12 17v4',dim:'M3 4v16 M21 4v16 M3 12h18 M7 8l-4 4 4 4 M17 8l4 4-4 4',eye:'M2 12Q12-3 22 12Q12 27 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',pick:'M4 3l16 9-7 1 4 7-3 2-4-8-5 5Z',hand:'M7 12V5a1.5 1.5 0 0 1 3 0v6-8a1.5 1.5 0 0 1 3 0v8-6a1.5 1.5 0 0 1 3 0v7-4a1.5 1.5 0 0 1 3 0v9q-1 5-7 5Q8 22 3 12q-1-4 4 0Z',undo:'M8 4 2 10l6 6 M3 10h11q8 0 7 10',redo:'M16 4l6 6-6 6 M21 10H10Q2 10 3 20',fit:'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6',line:'M4 20 20 4 M2 18h4v4H2Z M18 2h4v4h-4Z',circle:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0',bed:'M3 20V4h18v16Z M3 11h18 M6 7h4m4 0h4',table:'M3 7h18v10H3Z M6 4h4m4 0h4M6 20h4m4 0h4',help:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M9 9q1-5 6-2 2 3-3 6v1 M12 17h.1',rotate:'M4 11a8 8 0 1 1 2 7 M4 4v7h7',list:'M3 5h2m3 0h13M3 12h2m3 0h13M3 19h2m3 0h13'}
+const modes=['ออกแบบ','CAD','เฟอร์นิเจอร์','3D','AI Designer']
+const sets=[['ผนัง','ห้อง','ประตู','หน้าต่าง','บันได','วัดระยะ'],['เส้น','สี่เหลี่ยม','วงกลม','วัดระยะ','ออฟเซ็ต','ลบล่าสุด'],['โซฟา','เตียง','โต๊ะ','เก้าอี้','ตู้','หมุนชิ้นใหม่'],['หมุนซ้าย','หมุนขวา','มองจากบน','มองเฉียง'],['ตารางห้อง','จัดผัง','จัดเฟอร์ฯ','ตรวจพื้นที่']]
+const desc={
+'ไฟล์':'เลือกดูข้อมูลโครงการตัวอย่างหรือเริ่มวาดทับใหม่','บันทึก':'เก็บสำเนาการทดลองไว้ในหน่วยความจำของหน้าต่างนี้','ส่งออก':'ดูตัวเลือกไฟล์ส่งออกและข้อจำกัดของแต่ละแบบ','คู่มือปุ่ม':'เปิดหรือปิดรายการฟังก์ชันทั้งหมดด้านล่าง',
+'ออกแบบ':'วางผังห้องและช่องเปิด','CAD':'เขียนเส้นและวัดระยะบนแปลน','เฟอร์นิเจอร์':'เลือกชิ้นแล้วคลิกตำแหน่งที่ต้องการวาง','3D':'หมุนดูแปลนในมุมเอียง จำลองเฉพาะระนาบพื้น','AI Designer':'ทดลองขั้นตอนด้วยข้อมูลตัวอย่างที่เตรียมไว้',
+'ผนัง':'คลิกสองจุดเพื่อวาดผนังหนา 100 มม.','ห้อง':'คลิกมุมตรงข้ามสองจุดเพื่อวาดห้องและคำนวณพื้นที่','ประตู':'คลิกเพื่อวางสัญลักษณ์ประตูกว้าง 900 มม.','หน้าต่าง':'คลิกเพื่อวางหน้าต่าง 1,200 มม.','บันได':'คลิกเพื่อวางบันไดตรง 1 × 3 ม.','วัดระยะ':'คลิกสองจุดเพื่อแสดงระยะจริงตามพิกัดแบบ',
+'เส้น':'คลิกจุดเริ่มและจุดปลาย','สี่เหลี่ยม':'กำหนดสองมุมตรงข้าม','วงกลม':'คลิกจุดศูนย์กลางแล้วคลิกกำหนดรัศมี','ออฟเซ็ต':'สร้างเส้นขนานห่าง 300 มม. จากเส้นหรือผนังล่าสุดที่เพิ่ม','ลบล่าสุด':'ลบรายการล่าสุดที่เพิ่มในชั้นนี้',
+'โซฟา':'วางโซฟา 2.1 × 0.85 ม.','เตียง':'วางเตียง 1.8 × 2 ม.','โต๊ะ':'วางโต๊ะ 1.6 × 0.8 ม.','เก้าอี้':'วางเก้าอี้ 0.5 × 0.5 ม.','ตู้':'วางตู้ 1.5 × 0.6 ม.','หมุนชิ้นใหม่':'หมุนเฟอร์นิเจอร์ที่จะวางครั้งถัดไป 90°',
+'หมุนซ้าย':'หมุนมุมมองทวนเข็ม 30°','หมุนขวา':'หมุนมุมมองตามเข็ม 30°','มองจากบน':'ดูในแนวตั้งฉากกับพื้น','มองเฉียง':'ดูผังพื้นเอียง 50°',
+'ตารางห้อง':'เปิดรายการขนาดห้องจาก CSV ของชั้นที่เลือก','จัดผัง':'แสดงตัวอย่างผังเปล่าจาก PoolHouse','จัดเฟอร์ฯ':'แสดงชุดเฟอร์นิเจอร์ที่เตรียมไว้ในแต่ละห้อง','ตรวจพื้นที่':'รวมพื้นที่ห้องแล้วเทียบเป้าหมายจาก CSV โดยไม่รวมเส้นที่ทดลองเพิ่ม',
+'ชั้น 1':'เปิดผังชั้นล่าง 12 พื้นที่','ชั้น 2':'เปิดผังชั้นบน 9 พื้นที่','เลือก':'คลิกพื้นที่ว่างในห้องเพื่ออ่านคุณสมบัติ','เลื่อน':'ลากแปลนเพื่อเลื่อนมุมมอง','ย้อนกลับ':'ยกเลิกการวาดครั้งล่าสุดในชั้นนี้','ทำซ้ำ':'คืนรายการที่เพิ่งยกเลิก','ย่อ':'ลดการขยาย','ขยาย':'เพิ่มการขยาย','พอดี':'คืนตำแหน่งและขนาดเริ่มต้น','ของตกแต่ง':'แสดงหรือซ่อนเฟอร์นิเจอร์ รถ และสัญลักษณ์บันไดเดิม','ชื่อห้อง':'แสดงหรือซ่อนข้อความในแปลน','เส้นมิติ':'แสดงหรือซ่อนเส้นบอกระยะเดิม','GRID':'เปิดปิดจุดตารางพื้นหลัง','SNAP':'จับพิกัดใกล้สุดทุก 100 มม.','ORTHO':'บังคับเส้น ผนัง และระยะวัดให้ขนานแกน','รัน':'ใช้ชื่อเครื่องมือภาษาไทย หรือ LINE, RECT, CIRCLE, WALL, DIM, UNDO, REDO, ZOOM, PAN และ SELECT'}
+const groups={'โครงการ':['ไฟล์','บันทึก','ส่งออก','คู่มือปุ่ม'],'โหมด':modes,'สถาปัตยกรรม':sets[0],'เขียนแบบ':sets[1],'จัดของ':sets[2],'มุมมอง':sets[3],'ผู้ช่วยจำลอง':sets[4],'แปลน':['ชั้น 1','ชั้น 2','เลือก','เลื่อน','ย้อนกลับ','ทำซ้ำ','ย่อ','ขยาย','พอดี'],'เลเยอร์และคำสั่ง':['ของตกแต่ง','ชื่อห้อง','เส้นมิติ','GRID','SNAP','ORTHO','รัน']}
+const data=ROOM_DATA
+let floor=0,mode=0,tool='เลือก',zoom=1,dx=0,dy=0,angle=0,tilt=0,rot=0,start=null,drag=null,saved=null,chosen=7,svg,overlay
+let marks=[[],[]],future=[[],[]],flags={'GRID':true,'SNAP':true,'ORTHO':false,'ของตกแต่ง':true,'ชื่อห้อง':true,'เส้นมิติ':true}
+const icon=k=>icons[k]?'<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="'+icons[k]+'"/></svg>':''
+const btn=(n,k,label=n)=>'<button type="button" class="cursor-interaction" aria-label="'+n+'" data-name="'+n+'" data-tooltip="'+desc[n]+'">'+icon(k)+label+'</button>'
+function put(id,names,ks=[]){q(id).innerHTML=names.map((n,i)=>btn(n,ks[i])).join('')}
+put('file',['ไฟล์','บันทึก','ส่งออก'],['file','save','out'])
+put('modes',modes,['home','cad','sofa','cube','ai'])
+q('modes').innerHTML+='<span class="gap"></span>'+btn('คู่มือปุ่ม','help')
+put('floors',['ชั้น 1','ชั้น 2'],['layers','layers'])
+put('layers',['ของตกแต่ง','ชื่อห้อง','เส้นมิติ'],['sofa','list','dim'])
+q('bar').innerHTML=btn('เลือก','pick')+btn('เลื่อน','hand')+'<span class="gap"></span>'+btn('ย้อนกลับ','undo','')+btn('ทำซ้ำ','redo','')
+q('zoom').innerHTML=btn('ย่อ','','−')+'<span id="psvalue"></span>'+btn('ขยาย','', '+')+btn('พอดี','fit')
+put('snap',['GRID','SNAP','ORTHO'])
+q('guide').innerHTML=Object.entries(groups).map(([k,v])=>'<section><strong>'+k+'</strong>'+v.map(n=>'<p><b>'+n+'</b> · '+desc[n]+'</p>').join('')+'</section>').join('')
+function say(s,h='วิธีใช้งาน'){q('msg').textContent=s;q('hint').textContent=h}
+function pair(a,b){return '<div class="pair"><span>'+a+'</span><b>'+b+'</b></div>'}
+function props(){
+const [n,w,l,h,id]=data[floor][chosen]
+q('code').textContent='F'+(floor+1)
+q('props').innerHTML='<div class="result">'+n+'</div><div class="info">'+id+'</div>'+pair('กว้าง',w.toFixed(2)+' ม.')+pair('ยาว',l.toFixed(2)+' ม.')+pair(id==='F1_POOL'?'ลึก':'สูง',h.toFixed(2)+' ม.')+pair('พื้นที่',(w*l).toFixed(2)+' ตร.ม.')
+svg.querySelectorAll('[data-room]').forEach((p,i)=>p.classList.toggle('chosen',i===chosen))
+}
+function refresh(){
+sheet.style.transform='translate('+dx+'px,'+dy+'px) scale('+zoom+') rotateX('+tilt+'deg) rotateZ('+angle+'deg)'
+sheet.classList.toggle('noFurniture',!flags['ของตกแต่ง']);sheet.classList.toggle('noLabels',!flags['ชื่อห้อง']);sheet.classList.toggle('noDims',!flags['เส้นมิติ'])
+q('stage').classList.toggle('dots',flags.GRID)
+q('value').textContent=Math.round(zoom*100)+'%'
+board.style.cursor=tool==='เลือก'?'default':tool==='เลื่อน'?'grab':'crosshair'
+root.querySelectorAll('[data-name]').forEach(b=>{let n=b.dataset.name;b.setAttribute('aria-pressed',String(n===modes[mode]||n===tool||n==='ชั้น '+(floor+1)||flags[n]===true||n==='คู่มือปุ่ม'&&!q('guide').hidden))
+if(n==='ย้อนกลับ'||n==='ทำซ้ำ')b.disabled=!(n==='ย้อนกลับ'?marks:future)[floor].length})
+overlay.innerHTML=marks[floor].map(m=>m.html).join('')+(start?'<circle cx="'+start.x+'" cy="'+start.y+'" r="100" fill="#fc7f34"/>':'')
+}
+function fit(){dx=dy=0;zoom=1;angle=tilt=0}
+function loadFloor(){
+sheet.replaceChildren(q(floor?'two':'one').content.cloneNode(true));svg=sheet.querySelector('svg')
+overlay=document.createElementNS('http://www.w3.org/2000/svg','g');svg.append(overlay)
+props();refresh()
+}
+function palette(){
+q('title').textContent=modes[mode]
+put('tools',sets[mode],[['wall','room','door','window','stairs','dim'],['line','room','circle','dim','layers','undo'],['sofa','bed','table','sofa','window','rotate'],['undo','redo','room','cube'],['list','room','sofa','dim']][mode])
+put('quick',mode===4?['เลือก','พอดี','คู่มือปุ่ม']:['ตารางห้อง','ตรวจพื้นที่','จัดเฟอร์ฯ'],mode===4?['pick','fit','help']:['list','dim','ai'])
+}
+function add(m){marks[floor].push(m);future[floor]=[];refresh()}
+function line(a,b,t){
+let len=Math.hypot(b.x-a.x,b.y-a.y)
+if(len<1)return say('เลือกจุดที่ต่างกัน')
+let s='<line x1="'+a.x+'" y1="'+a.y+'" x2="'+b.x+'" y2="'+b.y+'" stroke="#1263c3" stroke-width="'+(t==='ผนัง'?100:40)+'"/>'
+if(t==='วัดระยะ')s+='<text x="'+(a.x+b.x)/2+'" y="'+((a.y+b.y)/2-75)+'" font-size="315" fill="#0756a2" text-anchor="middle">'+Math.round(len)+' mm</text>'
+add({a,b,t,html:s});say(t+' ยาว '+Math.round(len)+' มม.')
+}
+function act(n){
+start=null;say(desc[n]||n,n)
+if(modes.includes(n)){mode=modes.indexOf(n);palette();tool='เลือก';fit();if(mode===3){angle=-25;tilt=50;tool='เลื่อน'}}
+else if(n==='ชั้น 1'||n==='ชั้น 2'){floor=n==='ชั้น 1'?0:1;chosen=floor?5:7;fit();if(mode===3){angle=-25;tilt=50}loadFloor()}
+else if(n in flags){flags[n]=!flags[n];say(desc[n]+' · '+(flags[n]?'เปิด':'ปิด'),n)}
+else if(n==='คู่มือปุ่ม'){q('guide').hidden=!q('guide').hidden;say(q('guide').hidden?'ปิดคู่มือแล้ว':'เลื่อนลงด้านล่างเพื่อดูหน้าที่ทุกปุ่ม')}
+else if(n==='ย่อ'||n==='ขยาย')zoom=Math.min(5,Math.max(.4,zoom*(n==='ย่อ'?.8:1.25)))
+else if(n==='พอดี')fit()
+else if(n==='เลื่อน'||n==='เลือก')tool=n
+else if(n==='ย้อนกลับ'||n==='ลบล่าสุด'){if(marks[floor].length)future[floor].push(marks[floor].pop());else say('ยังไม่มีรายการที่เพิ่ม')}
+else if(n==='ทำซ้ำ'){if(future[floor].length)marks[floor].push(future[floor].pop());else say('ไม่มีรายการให้ทำซ้ำ')}
+else if(n==='ออฟเซ็ต'){let m=marks[floor].slice().reverse().find(m=>m.t==='เส้น'||m.t==='ผนัง');if(m){let x=m.b.x-m.a.x,y=m.b.y-m.a.y,k=300/Math.hypot(x,y),shift=p=>({x:p.x-y*k,y:p.y+x*k});line(shift(m.a),shift(m.b),m.t)}else say('วาดเส้นหรือผนังก่อนสร้างแนวขนาน')}
+else if(n==='หมุนชิ้นใหม่'){rot=(rot+90)%360;say('ชิ้นถัดไปหมุน '+rot+'°')}
+else if(n==='หมุนซ้าย'||n==='หมุนขวา')angle+=n==='หมุนซ้าย'?-30:30
+else if(n==='มองจากบน'||n==='มองเฉียง')tilt=n==='มองจากบน'?0:50
+else if(n==='จัดผัง'||n==='จัดเฟอร์ฯ'){flags['ของตกแต่ง']=n==='จัดเฟอร์ฯ';say(desc[n]+' · ตัวอย่างจำลอง ไม่มีการเรียก AI')}
+else if(n==='ตรวจพื้นที่'){let sum=data[floor].reduce((s,r)=>s+r[1]*r[2],0);say(data[floor].length+' พื้นที่ รวม '+sum.toFixed(2)+' ตร.ม. ต่างจาก CSV '+Math.abs(sum-[160.8,94.9][floor]).toFixed(2)+' ตร.ม. เฉพาะผังเดิม')}
+else if(n==='ตารางห้อง'){q('msg').innerHTML=data[floor].map(([name,w,l],i)=>'<button type="button" data-roomid="'+i+'">'+name+' '+w+' × '+l+' ม.</button>').join('')}
+else if(n==='บันทึก'){saved=structuredClone(marks);say('เก็บสำเนาแล้วในต้นแบบนี้ เปิดคืนได้ที่ไฟล์ สำเนาจะหายเมื่อโหลดหน้าใหม่')}
+else if(n==='ไฟล์'){q('msg').innerHTML='PoolHouse · 2 ชั้น · 21 พื้นที่<br><button type="button" data-act="restore">คืนสำเนา</button><button type="button" data-act="blank">ล้างสิ่งที่วาดเพิ่ม</button>'}
+else if(n==='ส่งออก'){q('msg').innerHTML='ตัวอย่างรูปแบบไฟล์<br>'+['DWG','DXF','PDF','PNG','CSV'].map(x=>'<button type="button" data-format="'+x+'">'+x+'</button>').join('')}
+else if(sets.flat().includes(n)){tool=n;tilt=angle=0}
+else say('ไม่พบคำสั่ง ลอง LINE, DIM หรือ WALL')
+refresh()
+}
+root.addEventListener('click',e=>{
+const b=e.target.closest('button');if(!b)return
+if(b.dataset.name)act(b.dataset.name)
+if(b.dataset.roomid){chosen=Number(b.dataset.roomid);props()}
+if(b.dataset.act==='restore'){if(saved){marks=structuredClone(saved);future=[[],[]];say('คืนสำเนาแล้ว')}else say('ยังไม่มีสำเนา กดบันทึกก่อน');refresh()}
+if(b.dataset.act==='blank'){future[floor]=marks[floor].slice().reverse();marks[floor]=[];say('ล้างรายการทดลองในชั้นนี้แล้ว กดทำซ้ำเพื่อคืนทีละชิ้น');refresh()}
+if(b.dataset.format){let f=b.dataset.format;say(({DWG:'แปลง DXF ด้วย CADCraft เป็น DWG แยกชั้น',DXF:'ส่งเส้น วงกลม และข้อความเข้า CAD',PDF:'จัดแผ่นแบบสำหรับพิมพ์',PNG:'สร้างภาพแปลนสำหรับนำเสนอ',CSV:'ส่งตารางขนาดและพื้นที่ห้อง'})[f]+' · สาธิตเท่านั้น ยังไม่สร้างไฟล์',f)}
+})
+board.onpointerdown=e=>{
+if(tool==='เลื่อน'){drag=[e.clientX-dx,e.clientY-dy];board.setPointerCapture(e.pointerId);return}
+const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse()),g=flags.SNAP?100:1
+const x=Math.round(p.x/g)*g,y=Math.round(p.y/g)*g
+if(tool==='เลือก'){let hit=[...svg.querySelectorAll('[data-room]')].find(r=>r.isPointInFill(p));if(hit){chosen=+hit.dataset.room;props();say('เลือก '+data[floor][chosen][0]+' แล้ว')}return}
+if(['เส้น','ผนัง','วัดระยะ','วงกลม','ห้อง','สี่เหลี่ยม'].includes(tool)){
+if(!start){start={x,y};say('เลือกจุดที่สอง · '+x+', '+y+' มม.');refresh();return}
+let a=start,b={x,y};start=null;refresh()
+let w=Math.abs(x-a.x),h=Math.abs(y-a.y)
+if(['เส้น','ผนัง','วัดระยะ'].includes(tool)){if(flags.ORTHO){if(w>h)b.y=a.y;else b.x=a.x}return line(a,b,tool)}
+if(tool!=='วงกลม'&&(!w||!h))return say('เลือกสองมุมที่มีความกว้างและความยาว')
+let shape=tool==='วงกลม'?'<circle cx="'+a.x+'" cy="'+a.y+'" r="'+Math.hypot(w,h)+'"/>':'<rect x="'+Math.min(a.x,x)+'" y="'+Math.min(a.y,y)+'" width="'+w+'" height="'+h+'"/>'
+add({html:'<g stroke="#1263c3" fill="#1987e129" stroke-width="'+(tool==='ห้อง'?100:40)+'">'+shape+'</g>'});say(tool==='วงกลม'?'รัศมี '+Math.round(Math.hypot(w,h))+' มม.':'พื้นที่ '+(w*h/1000000).toFixed(2)+' ตร.ม.');return}
+const shapes={'โซฟา':'M0 0H2100V850H0Z M160 850V180H1940V850M1050 180V850','เตียง':'M0 0H1800V2000H0Z M0 540H1800M170 100H810V420H170ZM970 100H1630V420H970Z','โต๊ะ':'M0 0H1600V800H0Z','เก้าอี้':'M0 0H500V500H0ZM0 110H500','ตู้':'M0 0H1500V600H0Z M750 0V600','ประตู':'M0 900V0A900 900 0 0 1 900 900','หน้าต่าง':'M0 0H1200V130H0ZM0 65H1200','บันได':'M0 0H1000V3000H0Z'+Array.from({length:9},(_,i)=>'M0 '+(i+1)*300+'h1000').join('')}
+if(shapes[tool]){add({html:'<path transform="translate('+x+' '+y+') rotate('+rot+')" d="'+shapes[tool]+'" stroke="#175db6" stroke-width="35" fill="#deedff"/>'});say('วาง'+tool+'แล้ว · '+x+', '+y+' มม.')}
+}
+board.onpointermove=e=>{if(drag){dx=e.clientX-drag[0];dy=e.clientY-drag[1];refresh()}}
+board.onpointercancel=board.onpointerup=()=>drag=null
+q('cmd').onsubmit=e=>{e.preventDefault();let i=q('cmd').querySelector('input'),n=i.value.trim();act(({LINE:'เส้น',WALL:'ผนัง',DIM:'วัดระยะ',RECT:'สี่เหลี่ยม',CIRCLE:'วงกลม',PAN:'เลื่อน',SELECT:'เลือก',UNDO:'ย้อนกลับ',REDO:'ทำซ้ำ',ZOOM:'พอดี'})[n.toUpperCase()]||n);i.value=''}
+palette();loadFloor()
+if(globalThis.Tweak){const cfg={accent:'#106bba',dots:16},tw=new Tweak({container:root,onChange:()=>{root.style.setProperty('--accent',cfg.accent);q('stage').style.backgroundSize=cfg.dots+'px '+cfg.dots+'px'}});tw.addColorPicker(cfg,'accent',{label:'สีปุ่มหลัก'});tw.addSlider(cfg,'dots',{label:'ระยะจุดตาราง',min:10,max:30,unit:'px'})}
+})()
+</script>
+</div>

@@ -1,0 +1,44 @@
+
+ RUN  v5.0.3 C:/Users/jhinb/.genarator_ar/opencalque
+
+ ❯ packages/core/test/fillarea.test.ts (13 tests | 1 failed) 5074ms
+   ❯ the area round a point, among many lines (7)
+     × finds an area among curves of many points in a moment, when the gap is large beside their turns 3503ms
+(node:22092) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:27528) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2020) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23032) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:10924) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22240) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22672) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  packages/core/test/fillarea.test.ts > the area round a point, among many lines > finds an area among curves of many points in a moment, when the gap is large beside their turns
+AssertionError: expected 3480.8396999999995 to be less than 3000
+ ❯ packages/core/test/fillarea.test.ts:111:41
+    109|     const started = performance.now()
+    110|     const found = finder([room, ...wavy], 150, 3000)(at(-500, -500))!
+    111|     expect(performance.now() - started).toBeLessThan(3000)
+       |                                         ^
+    112|     // The room less the wavy lines, each a band about 700 by 300 once…
+    113|     expect(found.area).toBeGreaterThan(1.9e8)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 156 passed (157)
+      Tests  1 failed | 2949 passed (2950)
+   Start at  17:33:15
+   Duration  40.04s (import 53%, tests 35%, transform 11%)
+
+    Isolate  157 workers spawned · ~447ms startup each (spawn + environment, per file)
+             at least ~4.23s faster with isolate: false — reuses workers across files instead of one per file
+
